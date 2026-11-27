@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memorama 3D: Python Básico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🐍 Memorama 3D: Python Básico</h1>
+        <p>Encuentra cada comando de Python con su función</p>
+        <div class="stats">
+            <span>Intentos: <strong id="moves">0</strong></span>
+            <span>Parejas: <strong id="matches">0</strong> / 6</span>
+            <button id="restart-btn">Reiniciar</button>
+        </div>
+    </header>
+
+    <main class="game-container">
+        <div class="grid" id="card-grid"></div>
+    </main>
+
+    <div id="win-message" class="hidden">
+        <div class="modal">
+            <h2>🎉 ¡Excelente trabajo!</h2>
+            <p>Completaste el memorama de Python en <strong id="final-moves">0</strong> intentos.</p>
+            <button id="play-again-btn">Jugar de nuevo</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
